@@ -1,0 +1,467 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-18T15:52:49Z",
+  "title": "永夜列车「无尽号」界面设计",
+  "extensions": {
+    "colorMeta": {
+      "gold": {
+        "role": "primary",
+        "displayName": "黄铜金",
+        "tonalRamp": [
+          "oklch(15% 0.09032 83.79)",
+          "oklch(26% 0.09032 83.79)",
+          "oklch(38% 0.09032 83.79)",
+          "oklch(49% 0.09032 83.79)",
+          "oklch(61% 0.09032 83.79)",
+          "oklch(72% 0.09032 83.79)",
+          "oklch(84% 0.09032 83.79)",
+          "oklch(95% 0.09032 83.79)"
+        ]
+      },
+      "brass": {
+        "role": "primary",
+        "displayName": "铜牌底色",
+        "tonalRamp": [
+          "oklch(15% 0.09344 78.69)",
+          "oklch(26% 0.09344 78.69)",
+          "oklch(38% 0.09344 78.69)",
+          "oklch(49% 0.09344 78.69)",
+          "oklch(61% 0.09344 78.69)",
+          "oklch(72% 0.09344 78.69)",
+          "oklch(84% 0.09344 78.69)",
+          "oklch(95% 0.09344 78.69)"
+        ]
+      },
+      "brass-lit": {
+        "role": "primary",
+        "displayName": "亮铜色",
+        "tonalRamp": [
+          "oklch(15% 0.09441 82.82)",
+          "oklch(26% 0.09441 82.82)",
+          "oklch(38% 0.09441 82.82)",
+          "oklch(49% 0.09441 82.82)",
+          "oklch(61% 0.09441 82.82)",
+          "oklch(72% 0.09441 82.82)",
+          "oklch(84% 0.09441 82.82)",
+          "oklch(95% 0.09441 82.82)"
+        ]
+      },
+      "brass-ink": {
+        "role": "neutral",
+        "displayName": "铜牌刻字",
+        "tonalRamp": [
+          "oklch(15% 0.03903 67.25)",
+          "oklch(26% 0.03903 67.25)",
+          "oklch(38% 0.03903 67.25)",
+          "oklch(49% 0.03903 67.25)",
+          "oklch(61% 0.03903 67.25)",
+          "oklch(72% 0.03903 67.25)",
+          "oklch(84% 0.03903 67.25)",
+          "oklch(95% 0.03903 67.25)"
+        ]
+      },
+      "jade": {
+        "role": "secondary",
+        "displayName": "浅玉绿",
+        "tonalRamp": [
+          "oklch(15% 0.07577 165.75)",
+          "oklch(26% 0.07577 165.75)",
+          "oklch(38% 0.07577 165.75)",
+          "oklch(49% 0.07577 165.75)",
+          "oklch(61% 0.07577 165.75)",
+          "oklch(72% 0.07577 165.75)",
+          "oklch(84% 0.07577 165.75)",
+          "oklch(95% 0.07577 165.75)"
+        ]
+      },
+      "paper": {
+        "role": "tertiary",
+        "displayName": "旧票纸",
+        "tonalRamp": [
+          "oklch(15% 0.08623 80.66)",
+          "oklch(26% 0.08623 80.66)",
+          "oklch(38% 0.08623 80.66)",
+          "oklch(49% 0.08623 80.66)",
+          "oklch(61% 0.08623 80.66)",
+          "oklch(72% 0.08623 80.66)",
+          "oklch(84% 0.08623 80.66)",
+          "oklch(95% 0.08623 80.66)"
+        ]
+      },
+      "paper-ink": {
+        "role": "neutral",
+        "displayName": "票面棕墨",
+        "tonalRamp": [
+          "oklch(15% 0.04816 49.18)",
+          "oklch(26% 0.04816 49.18)",
+          "oklch(38% 0.04816 49.18)",
+          "oklch(49% 0.04816 49.18)",
+          "oklch(61% 0.04816 49.18)",
+          "oklch(72% 0.04816 49.18)",
+          "oklch(84% 0.04816 49.18)",
+          "oklch(95% 0.04816 49.18)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "墨蓝",
+        "tonalRamp": [
+          "oklch(15% 0.03036 265.82)",
+          "oklch(26% 0.03036 265.82)",
+          "oklch(38% 0.03036 265.82)",
+          "oklch(49% 0.03036 265.82)",
+          "oklch(61% 0.03036 265.82)",
+          "oklch(72% 0.03036 265.82)",
+          "oklch(84% 0.03036 265.82)",
+          "oklch(95% 0.03036 265.82)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "暗铜线",
+        "tonalRamp": [
+          "oklch(15% 0.08119 73.69)",
+          "oklch(26% 0.08119 73.69)",
+          "oklch(38% 0.08119 73.69)",
+          "oklch(49% 0.08119 73.69)",
+          "oklch(61% 0.08119 73.69)",
+          "oklch(72% 0.08119 73.69)",
+          "oklch(84% 0.08119 73.69)",
+          "oklch(95% 0.08119 73.69)"
+        ]
+      },
+      "snow": {
+        "role": "neutral",
+        "displayName": "雪白",
+        "tonalRamp": [
+          "oklch(15% 0.03199 87.29)",
+          "oklch(26% 0.03199 87.29)",
+          "oklch(38% 0.03199 87.29)",
+          "oklch(49% 0.03199 87.29)",
+          "oklch(61% 0.03199 87.29)",
+          "oklch(72% 0.03199 87.29)",
+          "oklch(84% 0.03199 87.29)",
+          "oklch(95% 0.03199 87.29)"
+        ]
+      },
+      "pale": {
+        "role": "neutral",
+        "displayName": "暖象牙白",
+        "tonalRamp": [
+          "oklch(15% 0.05789 84.01)",
+          "oklch(26% 0.05789 84.01)",
+          "oklch(38% 0.05789 84.01)",
+          "oklch(49% 0.05789 84.01)",
+          "oklch(61% 0.05789 84.01)",
+          "oklch(72% 0.05789 84.01)",
+          "oklch(84% 0.05789 84.01)",
+          "oklch(95% 0.05789 84.01)"
+        ]
+      },
+      "dim": {
+        "role": "neutral",
+        "displayName": "浅褐灰",
+        "tonalRamp": [
+          "oklch(15% 0.04841 85.15)",
+          "oklch(26% 0.04841 85.15)",
+          "oklch(38% 0.04841 85.15)",
+          "oklch(49% 0.04841 85.15)",
+          "oklch(61% 0.04841 85.15)",
+          "oklch(72% 0.04841 85.15)",
+          "oklch(84% 0.04841 85.15)",
+          "oklch(95% 0.04841 85.15)"
+        ]
+      },
+      "soft": {
+        "role": "neutral",
+        "displayName": "雾灰",
+        "tonalRamp": [
+          "oklch(15% 0.01037 228.91)",
+          "oklch(26% 0.01037 228.91)",
+          "oklch(38% 0.01037 228.91)",
+          "oklch(49% 0.01037 228.91)",
+          "oklch(61% 0.01037 228.91)",
+          "oklch(72% 0.01037 228.91)",
+          "oklch(84% 0.01037 228.91)",
+          "oklch(95% 0.01037 228.91)"
+        ]
+      },
+      "copy": {
+        "role": "neutral",
+        "displayName": "纸白",
+        "tonalRamp": [
+          "oklch(15% 0.01244 91.52)",
+          "oklch(26% 0.01244 91.52)",
+          "oklch(38% 0.01244 91.52)",
+          "oklch(49% 0.01244 91.52)",
+          "oklch(61% 0.01244 91.52)",
+          "oklch(72% 0.01244 91.52)",
+          "oklch(84% 0.01244 91.52)",
+          "oklch(95% 0.01244 91.52)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "车名",
+        "purpose": "左上角列车名。"
+      },
+      "headline": {
+        "displayName": "近看标题",
+        "purpose": "物件名、手记标题和机关名称。"
+      },
+      "title": {
+        "displayName": "车厢名",
+        "purpose": "显示车号与当前位置。"
+      },
+      "narration": {
+        "displayName": "旁白",
+        "purpose": "玩家在车厢里观察到的现象。"
+      },
+      "body": {
+        "displayName": "正文",
+        "purpose": "调查说明及物件描述。"
+      },
+      "label": {
+        "displayName": "工具名称",
+        "purpose": "底部工具图标下的短标签。"
+      },
+      "hint": {
+        "displayName": "操作指引",
+        "purpose": "旁白下方可点击的下一步提示。"
+      },
+      "action": {
+        "displayName": "次要操作",
+        "purpose": "描边按钮和文字按钮。"
+      },
+      "action-main": {
+        "displayName": "主要操作",
+        "purpose": "实色铜牌按钮。"
+      },
+      "time": {
+        "displayName": "时间",
+        "purpose": "车内报时，数字等宽排列。"
+      }
+    },
+    "shadows": [
+      {
+        "name": "text-shadow",
+        "value": "0 2px 4px #050513, 0 1px 12px #0a0614",
+        "purpose": "在亮窗和车灯前衬出文字。"
+      },
+      {
+        "name": "locator",
+        "value": "inset 0 0 6px #ffdc8e5e,0 0 8px #ff9c2180",
+        "purpose": "勾出调查光环。"
+      },
+      {
+        "name": "target",
+        "value": "0 0 23px #ffb832cb, inset 0 0 12px #ffbd4ebb",
+        "purpose": "标出引导目标。"
+      },
+      {
+        "name": "here",
+        "value": "0 0 10px #ffb01d",
+        "purpose": "点亮当前车厢的菱形。"
+      },
+      {
+        "name": "artifact",
+        "value": "drop-shadow(3px 10px 11px #030913b8)",
+        "purpose": "沿近看实物边缘投影。"
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease",
+        "value": "cubic-bezier(.19, 1, .22, 1)",
+        "purpose": "换厢、视野移动和近看面板共用的缓动。"
+      },
+      {
+        "name": "crossing",
+        "value": ".54s",
+        "purpose": "换厢时由暗转明。"
+      },
+      {
+        "name": "pan",
+        "value": ".7s",
+        "purpose": "目标切换时平移，拖动时停用缓动。"
+      },
+      {
+        "name": "consult",
+        "value": ".32s",
+        "purpose": "近看面板上移 12 像素并淡入。"
+      },
+      {
+        "name": "echo",
+        "value": "3s",
+        "purpose": "普通光环的扩散周期。"
+      },
+      {
+        "name": "target-echo",
+        "value": "2.2s",
+        "purpose": "当前目标的扩散周期。"
+      },
+      {
+        "name": "reduced",
+        "value": ".01ms",
+        "purpose": "系统要求减少动态时缩短界面过渡和动画。"
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "换厢箭头收起车名（可平移时）",
+        "value": "1100px"
+      },
+      {
+        "name": "压缩顶部工具",
+        "value": "1040px"
+      },
+      {
+        "name": "车厢图三列",
+        "value": "940px"
+      },
+      {
+        "name": "简化车厢导航",
+        "value": "740px"
+      },
+      {
+        "name": "近看上下排列与两列车厢图",
+        "value": "690px"
+      },
+      {
+        "name": "竖向布局（高度至少 460 像素）",
+        "value": "600px"
+      },
+      {
+        "name": "横屏精简布局（最大高度）",
+        "value": "595px"
+      },
+      {
+        "name": "横屏浮层两栏（最大高度）",
+        "value": "530px"
+      },
+      {
+        "name": "收起报时",
+        "value": "359px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "主要操作",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "调查完实物后回到车厢。",
+      "html": "<button type=\"button\" class=\"ds-primary\">继续调查</button>",
+      "css": ".ds-primary{border:0;background:none;cursor:pointer;padding:0;font-family:var(--body,'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif);font-variant-numeric:tabular-nums}.ds-primary:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-primary:active:not(:disabled){filter:brightness(.93)}.ds-primary{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-size:15px;font-weight:550;letter-spacing:.08em;transition:color .2s,background-color .2s,filter .2s;line-height:1.25;padding:12px 24px;color:#291907;background:#e9c181;font-weight:650;outline:1px solid #976734;outline-offset:-4px}.ds-primary:hover:not(:disabled){background:#ffdb97}.ds-primary:focus-visible{outline-offset:4px;outline:2px solid var(--snow,#fff5de)}.ds-primary:disabled{opacity:.45;cursor:not-allowed}"
+    },
+    {
+      "name": "描边操作",
+      "kind": "button",
+      "refersTo": "button-outline",
+      "description": "手记为空时提供返回入口。",
+      "html": "<button type=\"button\" class=\"ds-outline\">回到车厢</button>",
+      "css": ".ds-outline{border:0;background:none;cursor:pointer;padding:0;font-family:var(--body,'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif);font-variant-numeric:tabular-nums}.ds-outline:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-outline:active:not(:disabled){filter:brightness(.93)}.ds-outline{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-size:15px;font-weight:550;letter-spacing:.08em;transition:color .2s,background-color .2s,filter .2s;line-height:1.25;padding:12px 24px;color:var(--gold,#f5d493);border:1px solid #a98958}.ds-outline:hover{background:#2e3840}"
+    },
+    {
+      "name": "文字操作",
+      "kind": "button",
+      "refersTo": "button-plain",
+      "description": "查到线索后直接前往机关。",
+      "html": "<button type=\"button\" class=\"ds-plain\">去检票 <svg viewBox=\"0 0 24 24\" width=\"16\" height=\"16\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 12h18m-6-6 6 6-6 6\"/></svg></button>",
+      "css": ".ds-plain{border:0;background:none;cursor:pointer;padding:0;font-family:var(--body,'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif);font-variant-numeric:tabular-nums}.ds-plain:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-plain:active:not(:disabled){filter:brightness(.93)}.ds-plain{min-height:44px;display:inline-flex;align-items:center;justify-content:center;gap:.55em;font-size:15px;font-weight:550;letter-spacing:.08em;transition:color .2s,background-color .2s,filter .2s;line-height:1.25;color:var(--gold,#f5d493)}.ds-plain:hover{color:var(--snow,#fff5de)}"
+    },
+    {
+      "name": "声音开关",
+      "kind": "button",
+      "refersTo": "button-round",
+      "description": "报时旁的声音按钮。",
+      "html": "<button type=\"button\" class=\"ds-round-button\" aria-label=\"开启声音\"><svg viewBox=\"0 0 24 24\" width=\"23\" height=\"23\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.57\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M3 10h4l5-4v12l-5-4H3zM16 10l5 5m0-5-5 5\" /></svg></button>",
+      "css": ".ds-round-button{border:0;background:none;cursor:pointer;padding:0;font-family:var(--body,'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif);font-variant-numeric:tabular-nums}.ds-round-button:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-round-button:active:not(:disabled){filter:brightness(.93)}.ds-round-button{color:var(--pale,#ffeac1);width:clamp(40px,3.03vw,56px);aspect-ratio:1;border:1px solid #eaca8f70;background:#101628a6;border-radius:50%;display:inline-grid;place-items:center;transition:color .23s, border-color .23s, background-color .23s}.ds-round-button svg{width:54%;height:54%}.ds-round-button:hover{color:var(--snow,#fff5de);border-color:var(--pale,#ffeac1);background-color:#32261f}.ds-round-button:focus-visible{color:var(--snow,#fff5de);border-color:var(--pale,#ffeac1);background-color:#32261f}"
+    },
+    {
+      "name": "手记入口",
+      "kind": "button",
+      "refersTo": "button-tool",
+      "description": "线描图标下方显示工具名称。",
+      "html": "<button type=\"button\" class=\"ds-tool\"><svg viewBox=\"0 0 24 24\" width=\"31\" height=\"31\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.28\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M4 4.2 16 3c1.1 0 2 .9 2 2v15.5L6 22a2 2 0 0 1-2-2zM6 19.2l12-1.3M7 4v14M16 3v6\"/><path d=\"M12.5 7.6 15 10l-2.5 3.2L10 11zM20 6v11.2M8 20l7-.7\"/></svg><span>手记</span></button>",
+      "css": ".ds-tool{border:0;background:none;cursor:pointer;padding:0;font-family:var(--body,'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif);font-variant-numeric:tabular-nums}.ds-tool:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-tool:active:not(:disabled){filter:brightness(.93)}.ds-tool{min-width:clamp(60px,4.4vw,86px);min-height:50px;display:flex;align-items:center;gap:8px;flex-direction:column;justify-content:center;color:var(--pale,#ffeac1);font:550 clamp(14px,1.08vw,20px)/1.32 var(--serif,'Train Serif', 'Noto Serif CJK SC', 'STZhongsong', 'Songti SC', 'SimSun', serif);letter-spacing:.13em;transition:color .24s}.ds-tool svg{color:var(--gold,#f5d493);width:clamp(28px,2.15vw,42px);height:auto;filter:drop-shadow(0 2px 4px #090913);transition:transform .32s var(--ease,cubic-bezier(.19, 1, .22, 1)), color .27s}.ds-tool:hover{color:#fff3c5}.ds-tool:focus-visible{color:#fff3c5}.ds-tool:hover svg{color:#fff3c5;transform:translateY(-3px)}"
+    },
+    {
+      "name": "车厢定位",
+      "kind": "nav",
+      "refersTo": "station",
+      "description": "当前车号、车名和六节车厢的位置图，点击可查看车厢图。",
+      "html": "<button type=\"button\" class=\"ds-station\" aria-label=\"当前在观景车厢，打开车厢图\"><span class=\"ds-station-name\"><i></i>03<b></b>观景车厢<i></i></span><span class=\"ds-track\" aria-hidden=\"true\"><i></i><i class=\"ds-visited\"></i><i class=\"ds-here\"></i><i></i><i></i><i></i></span></button>",
+      "css": ".ds-station{border:0;background:none;cursor:pointer;padding:0;font-family:var(--body,'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif);font-variant-numeric:tabular-nums}.ds-station:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-station:active:not(:disabled){filter:brightness(.93)}.ds-station{padding:3px 15px;display:flex;align-items:center;flex-direction:column;gap:clamp(9px,1.48vh,17px);min-height:44px;justify-content:center}.ds-station-name{display:flex;align-items:center;gap:.68em;font:600 clamp(18px,1.56vw,31px)/1.25 var(--serif,'Train Serif', 'Noto Serif CJK SC', 'STZhongsong', 'Songti SC', 'SimSun', serif);color:var(--snow,#fff5de);letter-spacing:.13em;white-space:nowrap;transition:color .25s}.ds-station-name b{height:5px;width:5px;background:var(--gold,#f5d493);transform:rotate(45deg);display:block;margin:0 1px 0 -2px}.ds-station-name i{height:1px;width:clamp(32px,5.3vw,100px);position:relative;color:var(--gold,#f5d493);background:linear-gradient(90deg,transparent, currentColor)}.ds-station-name i:after{content:\"\";position:absolute;display:block;width:5px;height:5px;right:-2px;top:-3px;transform:rotate(45deg);border:1px solid;background:var(--ink,#0c1220)}.ds-station-name i:last-child{transform:scaleX(-1)}.ds-station:hover .ds-station-name{color:var(--gold,#f5d493)}.ds-track{position:relative;display:flex;justify-content:center;align-items:center;gap:clamp(11px,1.1vw,20px);height:9px}.ds-track:before{content:\"\";height:1px;position:absolute;left:3px;right:3px;background:#dbb8769c}.ds-track i{display:block;position:relative;height:6px;width:6px;transform:rotate(45deg);background:#17141d;border:1px solid #d5b57c}.ds-track .ds-visited{background:#bd9049}.ds-track .ds-here{height:8px;width:8px;background:#ffe09b;border-color:#fff4cf;box-shadow:0 0 10px #ffb01d}"
+    },
+    {
+      "name": "单程车票",
+      "kind": "custom",
+      "refersTo": "ticket-paper",
+      "description": "放大车票核对座号，副券重复票面编号。",
+      "html": "<div class=\"ds-display\"><div class=\"ds-ticket-paper\" role=\"img\" aria-label=\"无尽号单程票，03 车，07 座，票号 01847\"> <div class=\"ds-ticket-main\"> <div class=\"ds-ticket-head\"><svg class=\"ds-train-mark\" viewBox=\"0 0 80 62\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linejoin=\"round\" aria-hidden=\"true\"> <path d=\"M7 28h11a22 22 0 0 1 44 0h11M13 23h3M64 23h3M40 0l1.5 4L45 6l-3.5 1.6L40 12l-1.5-4.4L35 6l3.5-2Z\" /> <path d=\"M24 40V22q16-13 32 0v18l-4 6H28zM23 21h34M28 25h8v8h-8zm16 0h8v8h-8zM40 23v10M25 37h6m18 0h6M28 46 20 57h40l-8-11M26 50h28M31 51l-3 6m8-6-1 6m14-6 3 6m-8-6 1 6M40 50v7\" /> <circle cx=\"40\" cy=\"40\" r=\"5.8\"/><circle cx=\"40\" cy=\"40\" r=\"2.5\" fill=\"currentColor\" stroke-width=\"0\"/> <path d=\"M24 28H1l4 4h15l4 4H9l4 4h10l3 4h-8l4 4h4M56 28h23l-4 4H60l-4 4h15l-4 4H57l-3 4h8l-4 4h-4M9 53h9m44 0h9M29 15h22M35 15v-4h10v4\" /> </svg><b>永夜列车</b><em>单程</em></div> <div class=\"ds-dest\">暮港<span></span> <i aria-label=\"两个打孔\"></i></div> <div class=\"ds-seat-data\"><span>03<small>车</small></span><em></em><span>07<small>座</small></span></div> <div class=\"ds-serial\"><span>无尽号</span> № 01847</div> </div> <div class=\"ds-ticket-stub\"><b>副券</b><span>03</span><span>07</span><i></i></div> </div></div>",
+      "css": ".ds-display{width:min(92%,340px);container-type:inline-size;text-align:center;margin:20px auto;font-variant-numeric:tabular-nums}.ds-ticket-paper{filter:drop-shadow(3px 10px 11px #030913b8);box-sizing:border-box}.ds-ticket-paper{color:#402516;font-family:var(--serif,'Train Serif', 'Noto Serif CJK SC', 'STZhongsong', 'Songti SC', 'SimSun', serif);background-color:#f2cf93;background-image:linear-gradient(102deg, #b173323f, transparent 15%, #ffedba55 50%, #ae713826 51%, transparent 68%,#d0935259), repeating-linear-gradient(21deg,#824e2012 0 1px,transparent 1px 3px);width:100%;aspect-ratio:1.93;transform:rotate(-6deg);display:grid;position:relative;grid-template-columns:79% 21%;padding:3cqw;border-radius:2px}.ds-ticket-main{display:flex;flex-direction:column;border:.6cqw double #6c4424;justify-content:space-between;padding:0 3cqw;line-height:1.1}.ds-ticket-head{display:flex;justify-content:space-between;align-items:center;padding:1.25cqw 0;border-bottom:1px solid #714522}.ds-seat-data{display:flex;justify-content:space-between;align-items:center;font:700 9cqw/1.15 var(--num,'Train Serif', Georgia, 'Times New Roman', serif);letter-spacing:.07em;justify-content:space-evenly}.ds-serial{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #70411d;font:600 3.6cqw/1.3 var(--num,'Train Serif', Georgia, 'Times New Roman', serif);letter-spacing:.1em;color:#882c1c;padding:1.5cqw 0}.ds-dest{display:flex;justify-content:space-between;align-items:center;font-size:5.3cqw;padding:1cqw 1.2cqw 0;font-weight:710;letter-spacing:.18em}.ds-ticket-head .ds-train-mark{width:12cqw;filter:none;color:#48271a}.ds-ticket-head b{font-size:5.7cqw;letter-spacing:.2em;font-weight:800}.ds-ticket-head em{color:#973022;font:700 3.5cqw/1.2 var(--serif,'Train Serif', 'Noto Serif CJK SC', 'STZhongsong', 'Songti SC', 'SimSun', serif);border:.4cqw solid;padding:.4cqw 1cqw;transform:rotate(6deg)}.ds-dest span{width:32%;height:1px;background:currentColor;position:relative}.ds-dest span:after{content:\"\";position:absolute;width:2cqw;height:1px;right:0;bottom:0;background:currentColor;transform:rotate(35deg);transform-origin:right}.ds-dest i{display:flex;gap:1.8cqw;padding:0 1cqw}.ds-dest i:before{content:\"\";width:4cqw;height:4cqw;border-radius:50%;background:#19212b;box-shadow:inset 1px 2px 2px #251717a3}.ds-dest i:after{content:\"\";width:4cqw;height:4cqw;border-radius:50%;background:#19212b;box-shadow:inset 1px 2px 2px #251717a3}.ds-seat-data small{font:600 4.3cqw/1 var(--serif,'Train Serif', 'Noto Serif CJK SC', 'STZhongsong', 'Songti SC', 'SimSun', serif);margin-left:1cqw}.ds-seat-data em{height:6cqw;width:1px;background:#70411d}.ds-serial span{font-family:var(--serif,'Train Serif', 'Noto Serif CJK SC', 'STZhongsong', 'Songti SC', 'SimSun', serif);color:#4d2d18}.ds-ticket-stub{border-left:.5cqw dashed #71401f;padding-left:1cqw;margin-left:2.2cqw;font-family:var(--num,'Train Serif', Georgia, 'Times New Roman', serif);display:flex;flex-direction:column;align-items:center;justify-content:space-around;color:#892f1c;font-weight:700;font-size:6.2cqw}.ds-ticket-stub b{font:700 4cqw/1.2 var(--serif,'Train Serif', 'Noto Serif CJK SC', 'STZhongsong', 'Songti SC', 'SimSun', serif);border-bottom:1px solid;padding-bottom:2cqw}.ds-ticket-stub i{width:5cqw;height:5cqw;border-radius:50%;background:#1a1d24;box-shadow:inset 1px 2px 2px #31181878}"
+    },
+    {
+      "name": "检票转轮",
+      "kind": "input",
+      "refersTo": "drum",
+      "description": "分别调整十位与个位，亮框表示当前输入位。",
+      "html": "<div class=\"ds-wheels\" aria-label=\"两位座号\"><div class=\"ds-drum ds-selected\"><button type=\"button\" aria-label=\"十位加一\"><svg viewBox=\"0 0 24 24\" width=\"23\" height=\"23\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 15 7-7 7 7\"/></svg></button><button type=\"button\" aria-label=\"十位，当前为0，点击加一\">0</button><button type=\"button\" aria-label=\"十位减一\"><svg viewBox=\"0 0 24 24\" width=\"23\" height=\"23\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 9 7 7 7-7\"/></svg></button></div><div class=\"ds-drum\"><button type=\"button\" aria-label=\"个位加一\"><svg viewBox=\"0 0 24 24\" width=\"23\" height=\"23\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 15 7-7 7 7\"/></svg></button><button type=\"button\" aria-label=\"个位，当前为0，点击加一\">0</button><button type=\"button\" aria-label=\"个位减一\"><svg viewBox=\"0 0 24 24\" width=\"23\" height=\"23\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m5 9 7 7 7-7\"/></svg></button></div></div>",
+      "css": ".ds-wheels{display:flex;justify-content:center;gap:9px;padding:6px 0}.ds-drum{box-sizing:border-box}.ds-drum button{border:0;background:none;cursor:pointer;padding:0;font-family:var(--body,'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif);font-variant-numeric:tabular-nums}.ds-drum button:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-drum button:active:not(:disabled){filter:brightness(.93)}.ds-drum{width:75px;padding:0 5px;outline:1px solid #9d764a;background:#30211e}.ds-drum.ds-selected{outline:1px solid #ffde90}.ds-drum button{display:flex;align-items:center;justify-content:center;height:36px;width:100%;color:var(--gold,#f5d493)}.ds-drum button:hover{color:var(--snow,#fff5de);background-color:#584031}.ds-drum button:nth-child(2){height:61px;font:40px/1 var(--num,'Train Serif', Georgia, 'Times New Roman', serif);color:#392010;background:linear-gradient(#ac814a, #ffe9ba 34%, #f5d391 71%, #99632d)}.ds-drum button:nth-child(2):hover{filter:brightness(1.1)}"
+    },
+    {
+      "name": "调查点",
+      "kind": "custom",
+      "refersTo": "locator",
+      "description": "光环圈出四角星，悬停或聚焦时出现物件名称。",
+      "html": "<button type=\"button\" aria-label=\"调查遗落的车票\" class=\"ds-hotspot\"><span class=\"ds-pin\" aria-hidden=\"true\"><i class=\"ds-flare\"></i><i class=\"ds-locator\"><svg viewBox=\"0 0 24 24\" width=\"13\" height=\"13\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"m12 2 2.3 7.7L22 12l-7.7 2.3L12 22l-2.3-7.7L2 12l7.7-2.3z\" fill=\"currentColor\" stroke-width=\".7\"/></svg></i><span class=\"ds-hotspot-name\">遗落的车票</span></span></button>",
+      "css": ".ds-hotspot{border:0;background:none;cursor:pointer;padding:0;font-family:var(--body,'Noto Sans SC', 'Microsoft YaHei', 'PingFang SC', system-ui, sans-serif);font-variant-numeric:tabular-nums}.ds-hotspot:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-hotspot:active:not(:disabled){filter:brightness(.93)}.ds-hotspot{position:relative;display:grid;place-items:center;min-width:36px;min-height:36px;margin:44px 54px 12px}.ds-hotspot:focus-visible{outline:1px dashed #ffe8b587;outline-offset:2px}.ds-pin{position:relative;display:grid;place-items:center;width:clamp(23px,1.87vw,38px);aspect-ratio:1;color:#fff5ce;filter:drop-shadow(0 2px 3px #291009ab)}.ds-pin .ds-locator{position:absolute;inset:0;display:grid;place-items:center;border:1px solid #fff3d8cc;border-radius:50%;background:#3b2d236b;box-shadow:inset 0 0 6px #ffdc8e5e,0 0 8px #ff9c2180;transition:transform .24s,background .24s}.ds-locator svg{width:65%;height:65%;filter:drop-shadow(0 0 3px #ffd14a)}.ds-hotspot-name{opacity:0;position:absolute;bottom:calc(100% + 11px);padding:.45em 1em;line-height:1.4;letter-spacing:.08em;font-family:var(--serif,'Train Serif', 'Noto Serif CJK SC', 'STZhongsong', 'Songti SC', 'SimSun', serif);font-size:clamp(13px,1vw,18px);font-weight:600;display:flex;align-items:center;gap:6px;background:#0f1522f5;border:1px solid #e5c587bd;white-space:nowrap;color:var(--pale,#ffeac1);transition:opacity .18s, transform .28s var(--ease,cubic-bezier(.19, 1, .22, 1));transform:translateY(4px)}.ds-hotspot-name:after{content:\"\";height:6px;width:6px;position:absolute;bottom:-4px;left:calc(50% - 4px);transform:rotate(45deg);background:#121927;border:solid #e5c587bd;border-width:0 1px 1px 0}.ds-hotspot:hover .ds-locator{transform:scale(1.14);background:#71461bcd}.ds-hotspot:focus-visible .ds-locator{transform:scale(1.14);background:#71461bcd}.ds-hotspot:hover .ds-hotspot-name{opacity:1;transform:none}.ds-hotspot:focus-visible .ds-hotspot-name{opacity:1;transform:none}.ds-flare{position:absolute;inset:-5px;border:1px solid #ffdf95;border-radius:50%;animation:ds-echo 3s infinite ease-out;pointer-events:none}@keyframes ds-echo{0%{transform:scale(.72);opacity:0}24%{opacity:.9}85%,100%{opacity:0;transform:scale(1.29)}}@media(prefers-reduced-motion:reduce){.ds-flare{display:none}}"
+    },
+    {
+      "name": "调查面板",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "双层铜线衬出实物说明，右上角保留退出按钮。",
+      "html": "<div class=\"ds-panel\"><button class=\"ds-exit\" type=\"button\" aria-label=\"关闭\"><svg width=\"23\" height=\"23\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.55\" stroke-linecap=\"round\" aria-hidden=\"true\"><path d=\"m5 5 14 14M5 19 19 5\"/></svg></button><div class=\"ds-scroll\"><h2>黄铜挂钟</h2><p>钟芯咔嗒咔嗒地响着，分针每次走到刻度边上，就会退回来。铜框下刻着「全列以此钟为准」。</p></div></div>",
+      "css": ".ds-panel{position:relative;background:radial-gradient(ellipse at top,#1a2936,#101a28 75%,#0d1421);border:1px solid #b4955f;padding:8px;color:var(--snow,#fff5de)}.ds-panel:before{content:\"\";inset:6px;position:absolute;border:1px solid #a781484f;pointer-events:none}.ds-scroll{padding:clamp(23px,3vw,54px)}.ds-scroll h2{margin:0;color:var(--pale,#ffeac1);font:650 clamp(26px,2.22vw,38px)/1.34 var(--serif,\"Train Serif\",\"Noto Serif CJK SC\",STZhongsong,\"Songti SC\",SimSun,serif);letter-spacing:.095em;padding-right:25px}.ds-scroll p{margin:15px 0 0;color:#ece9e0;font:400 clamp(15px,1.12vw,18px)/1.9 var(--body,\"Noto Sans SC\",\"Microsoft YaHei\",\"PingFang SC\",system-ui,sans-serif);letter-spacing:.045em}.ds-exit{position:absolute;right:16px;top:16px;height:42px;width:42px;display:grid;place-items:center;color:var(--gold,#f5d493);background:#0e1926cf;z-index:2;border:0;cursor:pointer;border-radius:50%;transition:color .22s,background .22s}.ds-exit:hover{color:var(--snow,#fff5de);background:#36414b}.ds-exit:focus-visible{outline:2px solid var(--pale,#ffeac1);outline-offset:4px}.ds-exit:active{filter:brightness(.93)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "灯下的夜班列车",
+    "overview": "车窗外的风景向后退，车厢里的实物留在玩家手边。先看清灯下的纸票、桌面的茶杯和门边的检票器，再从物件附近的亮点找到可以调查的地方。\n\n窗外的颜色随气候变化。车内始终用黄铜细线标明位置，用宋体写下眼前的见闻。打开手记或拿起车票时，窗外的景色停下来，纸面上的号码与文字成为视线的落点。",
+    "keyCharacteristics": [
+      "像素布景分层移动，界面文字和图标保持清晰。",
+      "菱形标车厢位置，圆环里的四角星标可调查的实物。",
+      "物件近看保留票孔、印章、刻度和字样，玩家能直接核对。"
+    ],
+    "rules": [
+      {
+        "name": "黄铜与玉绿",
+        "body": "黄铜色提示玩家可以做什么，浅玉绿配合勾号确认记录已经写入。",
+        "section": "colors"
+      },
+      {
+        "name": "旁白与指引",
+        "body": "宋体描述眼前发生的事，下面的黑体短句给出一个可执行的动作。",
+        "section": "typography"
+      },
+      {
+        "name": "近看实物",
+        "body": "压暗并虚化车厢，阴影沿实物轮廓落下，纸面和刻度保持清楚。",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "让物件和它的调查范围一起移动，用窄屏拖动与键盘逐项核对。",
+      "让已查看的物件仍可重读，关闭闪光后保留悬停和焦点反馈。",
+      "用“所在车厢”“查看权限”等文字说明地图状态，配合亮边或锁形图标。"
+    ],
+    "donts": [
+      "不要把点击范围缩到发光的小星上。",
+      "不要给像素布景套用图片平滑，也不要让说明文字跟着像素化。",
+      "不要把车号和座号的区别只写在提示里，票面上要保留“车”和“座”。"
+    ]
+  }
+}

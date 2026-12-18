@@ -1,0 +1,49 @@
+@font-face {
+  font-family: "Train Serif";
+  src: url("./assets/TrainSerifSC.woff2?inline") format("woff2");
+  font-weight: 200 900;
+  font-display: swap;
+}
+:root {
+  color-scheme: dark;
+  --serif: "Train Serif", "Noto Serif CJK SC", "STZhongsong", "Songti SC", "SimSun", serif;
+  --body: "Noto Sans SC", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  --num: "Train Serif", Georgia, "Times New Roman", serif;
+  --ink: #0c1220;
+  --blue: #121d2a;
+  --snow: #fff5de;
+  --gold: #f5d493;
+  --pale: #ffeac1;
+  --line: #a37e4c;
+  --dim: #c6b695;
+  --soft: #c9d1d5;
+  --jade: #a2e2c6;
+  --ease: cubic-bezier(.19, 1, .22, 1);
+  font-family: var(--body);
+  background: #090e19;
+  color: var(--snow);
+  font-synthesis: weight;
+  font-variant-numeric: tabular-nums;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  -webkit-tap-highlight-color: transparent;
+  caret-color: var(--gold);
+  scrollbar-color: var(--line) var(--ink);
+  scrollbar-width: thin;
+}
+* { box-sizing: border-box }
+html,body,#root { margin: 0; width: 100%; height: 100%; overflow: hidden; overscroll-behavior: none }
+body { min-width: 280px }
+::selection { color: var(--ink); background: var(--gold) }
+button { appearance: none; font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; user-select: none }
+button:disabled { opacity: .45; cursor: not-allowed }
+button:focus-visible, a:focus-visible { outline: 2px solid var(--pale); outline-offset: 4px }
+svg { display: block; flex: none }
+h1,h2,h3,p,ul,blockquote { margin: 0 }
+h1,h2,h3 { font-family: var(--serif); text-wrap: balance; line-height: 1.45 }
+button,span { -webkit-user-select: none }
+button, time, input { font-variant-numeric: tabular-nums }
+button:active:not(:disabled) { filter: brightness(.93) }
+@media (prefers-reduced-motion: reduce) {
+  *, *:before, *:after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important }
+}
